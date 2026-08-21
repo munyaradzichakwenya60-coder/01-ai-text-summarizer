@@ -1,0 +1,17 @@
+{
+  "name": "project-01-ai-text-summarizer",
+  "version": "1.0.0",
+  "description": "CLI tool that produces a 3-sentence summary using OpenAI API",
+  "main": "summarizer.js",
+  "scripts": {
+    "start": "node summarizer.js",
+    "experiment": "node temperature-experiment.js"
+  },
+  "keywords": ["openai", "summarizer", "prompt-engineering", "node"],
+  "author": "Tonde",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.86.1"
+  }
+}
